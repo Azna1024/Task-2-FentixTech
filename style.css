@@ -1,0 +1,285 @@
+/* ==========================================
+   GENERAL STYLES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Outfit', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444;
+    line-height: 1.6;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+.hero {
+    background-color: #fff;
+    padding: 100px 0 60px 0;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.brand {
+    flex: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    max-width: 280px;
+    margin-bottom: 25px;
+}
+
+.brand h1 {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+    margin: 10px 0;
+    color: #333;
+    font-weight: 800;
+}
+
+.brand p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================
+   STORE BUTTONS
+   ========================================== */
+.store-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* This creates the actual button shape */
+.store-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 54px; /* Set height for a uniform look */
+    min-width: 160px;
+    border-radius: 10px; /* Matches the rounded corners in your image */
+    transition: transform 0.3s ease, filter 0.3s ease;
+    overflow: hidden; /* Clips any white background from your images */
+    padding: 5px 15px;
+}
+
+/* Ensure the logo image fills the button properly */
+.store-badge img {
+    max-height: 120%;
+    max-width: 120%;
+    object-fit: contain;
+    display: block;
+}
+
+
+
+/* Professional hover effect */
+.store-badge:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+}
+/* ==========================================
+   FEATURE SECTIONS
+   ========================================== */
+.feature {
+    padding: 100px 0;
+    position: relative;
+    background-color: #fff;
+    z-index: 1;
+}
+
+.feature-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.feature-grid.reverse {
+    flex-direction: row-reverse;
+}
+
+.feature-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.feature-image img {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.feature-image img:hover {
+    transform: translateY(-5px);
+}
+
+.feature-text {
+    flex: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.feature-text h2 {
+    font-size: 2rem;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: 800;
+}
+
+.feature-text p {
+    font-size: 1.2rem;
+    color: #777;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.vectors {
+    max-width: 380px;
+    margin-bottom: 30px;
+}
+
+/* ==========================================
+   GRAY SECTION WITH WAVES
+   ========================================== */
+.gray-section {
+    background-color: #f5f7f9;
+    position: relative;
+    z-index: 2;
+}
+
+.gray-section::before, .gray-section::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+
+.gray-section::before {
+    top: -119px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath fill='%23f5f7f9' d='M0,120 C480,120 960,0 1440,0 L1440,120 Z' /%3E%3C/svg%3E");
+}
+
+.gray-section::after {
+    bottom: -119px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath fill='%23f5f7f9' d='M0,0 C480,0 960,120 1440,120 L1440,0 Z' /%3E%3C/svg%3E");
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+.footer {
+    background-color: #fff;
+    padding: 80px 0 40px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.footer p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.footer .store-buttons {
+    margin-bottom: 50px;
+}
+
+.contact-text {
+    margin-bottom: 30px !important;
+}
+
+.contact-text a {
+    color: #58a6ff;
+    font-weight: 600;
+}
+
+.contact-text a:hover {
+    text-decoration: underline;
+}
+
+.footer-logo {
+    max-width: 100px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+@media (max-width: 900px) {
+    .hero-content, .feature-grid, .feature-grid.reverse {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-image img, .feature-image img {
+        max-width: 80%;
+    }
+}
